@@ -8,7 +8,7 @@
 Prácticas 4 y 5 de Informática Gráfica: visualización de modelos 3D con OpenGL, iluminación, un modelo jerárquico animado y selección con el ratón.
 
 <div align="center">
-<img src="https://github.com/juanantms/IG/assets/156519758/ee3b80c2-4fff-46be-882f-8e4ad8eafbb0" width="420" alt="Modelo jerárquico de un AT-ST">
+<img src="https://github.com/juanantms/IG/assets/156519758/ee3b80c2-4fff-46be-882f-8e4ad8eafbb0" width="241" alt="Modelo jerárquico de un AT-ST">
 <br><sub>Modelo jerárquico de un AT-ST construido con primitivas</sub>
 </div>
 
